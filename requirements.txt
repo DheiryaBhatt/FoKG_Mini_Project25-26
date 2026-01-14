@@ -1,0 +1,19 @@
+# Knowledge Graph Fact-Checking System
+# Python Dependencies
+
+# Core RDF and SPARQL libraries
+rdflib==6.2.0
+SPARQLWrapper==2.0.0
+
+# HTTP requests (used by SPARQLWrapper)
+requests>=2.28.0
+
+# Optional: for improved performance
+lxml>=4.9.0
+
+# Development and testing
+pytest>=7.2.0
+pytest-cov>=4.0.0
+
+# Optional: for local ROC AUC computation (gerbil_selfcheck.py)
+scikit-learn>=1.2.0
